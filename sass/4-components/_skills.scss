@@ -1,0 +1,27 @@
+.skills {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 0.5rem 5rem;
+
+    p {
+        margin-bottom: 0.70rem;
+    }
+
+    @media screen and (min-width: 1024px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .progress {
+        background-color: #555353;
+        height: 0.5rem;
+        border: 1px solid $color-third;
+
+        .bg-highlight {
+            background-color: $color-highlight;
+        }
+    }
+
+}

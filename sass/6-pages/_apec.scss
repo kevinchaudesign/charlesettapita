@@ -1,0 +1,79 @@
+.page-apec {
+    //background-color: #20232E;
+    h2 {
+        margin-bottom: 1rem;
+    }
+    section {
+        background-color: #20232E;
+    }
+    .section__colors {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-column-gap: 2rem;
+        img:nth-child(3){
+            grid-row-start: 2;
+            grid-column-start: 1;
+            grid-column-end: 3;
+        } 
+        @media (min-width: 768px) {
+            grid-template-columns: 1fr 1fr;    
+            grid-column-gap: 8rem;
+            grid-row-gap: 4rem;      
+        }
+        @media (min-width: 1024px) {    
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-column-gap: 4rem;
+            img:nth-child(3){
+                grid-row-start: 1;
+                grid-column-start: 3;
+                grid-column-end: 5;
+            } 
+        }
+    }
+    .board {
+        display: grid;
+        grid-column-gap: 1rem;
+        background-color: #323844;
+        padding: 1rem;
+        &.board__x1 {
+            grid-template-columns: 1fr;
+        }
+        &.board__x2 {
+            grid-template-columns: 1fr 1fr;
+        }
+        &.board__x3 {
+            grid-template-columns: 1fr 1fr 1fr;
+        }
+        &.board__x4 {
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+        &.board__transparent {
+            background-color: transparent;
+        }
+        &.board__icons {
+            grid-template-columns: 1fr 1fr
+        }
+        @media screen and (min-width:768px) {
+            grid-column-gap: 3rem;
+            padding: 3rem;
+            &.board__icons {
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+        }
+    }
+    .apec__sidebar {
+        max-width: 100px;
+        height: auto;
+    }
+
+    h3 {
+        margin-top: 5rem;
+    }
+    .section--blue-medium {
+        background-color: #272D3A;
+    }
+    .header__inner {
+		background-image: linear-gradient(rgba(32,35,46,.6) 15%,rgba(32,35,46,.5) 30%,rgba(32,35,46,.4) 50%,rgba(32,35,46,.1) 90%,transparent 98%);
+	}
+}
+

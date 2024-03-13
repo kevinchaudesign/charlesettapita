@@ -1,0 +1,81 @@
+.logo-clients {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 0.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 3rem 0;
+
+    @media screen and (min-width: 768px) {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    @media screen and (min-width: 1024px) {
+        grid-template-columns: repeat(8, 1fr);
+    }
+
+    @media screen and (min-width: 1440px) {
+        grid-template-columns: repeat(12, 1fr);
+    }
+
+    li {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+
+        svg {
+            fill: $color-white;
+            .svgcolor-2 {
+                fill: $color-third;
+            }
+            .svgcolor-negative {
+                fill: $color-black;
+            }
+        }
+
+        img {
+            height: 50px;
+            width: auto;
+            align-self: center;
+            margin: 0;
+        }
+
+        .logo-square {
+            height: 40px;
+            width: auto;
+        }
+
+        .logo-height {
+            height: 60px;
+            width: auto;
+        }
+
+        .logo-low-wide {
+            height: 32px;
+            width: auto;
+        }
+
+        .logo-wide {
+            height: 20px;
+            width: auto;
+        }
+
+        .logo-extra-wide {
+            height: 12px;
+            width: auto;
+        }
+    }
+
+}
+
+.title-icon {
+    display: flex;
+    align-items: center;
+
+    img {
+        width: 40px;
+        height: auto;
+        margin: 0 1rem 0 0;
+    }
+}

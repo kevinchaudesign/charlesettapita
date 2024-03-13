@@ -1,0 +1,77 @@
+.lexique {
+    display: grid;
+    grid-template-columns: 1fr 20px;
+    ul {
+        padding-left: 0;
+    }
+    li {
+        list-style: none;
+    }
+    h3 {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+    }
+    p:last-child {
+        margin-bottom: 0;
+    }
+    .draft {
+        opacity: 0.3;
+    }
+    .lexique__words {
+        padding-right: 2rem;
+        .lexique__words__group {
+            padding-top: 6rem;
+            padding-bottom: 0;
+        }
+        .lexique__words__letter {
+            text-transform: uppercase;
+            font-size: 1rem;
+            margin-bottom: 0;
+            border-bottom: 1px solid #FFF;
+        }
+        .lexique__word {
+            padding-top: 1.5rem;
+            padding-bottom: 1.5rem;
+            &:not(:last-child) {
+                border-bottom: 1px solid #424245;
+            }
+            ul {
+                margin-left: 1rem;
+                margin-bottom: 1rem;
+            }
+            li {
+                list-style: disc;
+                font-size: 1rem;
+                margin-bottom: 0.5rem;
+                padding: 0;
+                border: none !important;
+            }
+            .source {
+                font-size: 1rem;
+                font-style: italic;
+            }
+        }
+        p {
+            font-size: 1rem;
+        }
+    }
+    .lexique__anchors {
+        ul {
+            position: sticky;
+            top : 6rem;
+        }
+        li {
+            text-transform: uppercase; 
+            font-size: 0.75rem;
+            line-height: 0.75rem;
+            margin-bottom: 0.5rem;
+            a {
+                color: #FFF;
+                display: table-cell;
+                width: 16px;
+                height: 16px;
+                text-align: center;
+            }
+        }
+    }
+}

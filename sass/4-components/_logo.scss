@@ -1,0 +1,40 @@
+.logo-kevin-chau {
+    display: flex;
+    align-items: center;
+    color: #FFF;
+
+    figure {
+        width: 42px;
+        height: 42px;
+        margin: 0;
+    }
+
+    .logo-text {
+        color: $text-color;
+        margin-left: 0.5rem;
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        font-family: $logo-font-family;
+        font-weight: 600;
+        letter-spacing: 0.2rem;
+        display: none;
+
+        @media(min-width: 768px) {
+            display: block;
+        }
+    }
+
+    &__outline {
+        stroke: $color-highlight;
+        fill: none;
+        stroke: $color-highlight;
+        stroke-width: 1px;
+        stroke-miterlimit: 10;
+    }
+}
+
+.navigation .logo-kevin-chau {
+    .logo-text {
+        display: block;
+    }
+}

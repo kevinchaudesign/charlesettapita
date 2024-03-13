@@ -1,0 +1,107 @@
+.home {
+    .section--cover {
+        background: url(../img/cover-drawing@2x.webp) no-repeat center center;
+        background-size: cover;
+        padding-bottom: 0;
+
+        @media screen and (min-width: 768px) {
+            background: url(../img/cover-drawing.webp) no-repeat center center;
+            background-size: cover;
+        }
+
+        .presentation {
+            margin-top: 4rem;
+
+            .h1-presentation {
+                color: $color-highlight
+            }
+
+            @media screen and (min-width: 768px) {
+                margin-top: 4rem;
+            }
+
+            &__desc {
+                margin: 0 auto;
+                width: 300px;
+
+                @media screen and (min-width: 768px) {
+                    width: 680px;
+                }
+            }
+        }
+    }
+}
+
+
+/****************************%**/
+/*********** SERVICES **********/
+/*******************************/
+.services {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 3rem;
+    padding-top: 3rem;
+
+    li {
+        list-style: none;
+    }
+
+    img {
+        margin-bottom: 15px;
+    }
+
+    @media screen and (min-width: 768px) {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+
+
+/****************************%**/
+/*********** CLIENTS **********/
+/*******************************/
+
+.clients-list {
+    background-color: #FFF;
+    border-top: 1px solid #e8e8e8;
+    border-left: 1px solid #e8e8e8;
+    padding-left: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+
+    @media(min-width:768px) {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    @media(min-width:1024px) {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    li {
+        list-style: none;
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: center;
+        border-bottom: 1px solid #e8e8e8;
+        border-right: 1px solid #e8e8e8;
+        padding: 2rem 0;
+        margin: 0;
+    }
+
+    img {
+        margin: 0;
+    }
+}
+
+.logo {
+    &_peugeot {
+        fill-rule: evenodd;
+        clip-rule: evenodd;
+        fill: #000;
+    }
+}
+
+#logo_peugeot {
+    height: 77px;
+}

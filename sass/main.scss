@@ -1,0 +1,52 @@
+// Utils
+@import "./1-utils/variables";
+@import "./1-utils/functions";
+@import "./1-utils/mixins";
+@import "./1-utils/extensions";
+@import "./1-utils/placeholders";
+
+// Vendors
+//@import "./2-vendors/bootstrap@v5.3.1/bootstrap.scss";
+
+//@import "./3-base/normalize";
+@import "./3-base/base";
+@import "./3-base/typography";
+@import "./3-base/_responsiveness";
+
+// Components
+@import "./4-components/logo";
+@import "./4-components/buttons";
+@import "./4-components/card";
+@import "./4-components/projects";
+@import "./4-components/videoPlayer";
+@import "./4-components/videoWrapper";
+@import "./4-components/filtering-gallery-images";
+@import "./4-components/timeline";
+@import "./4-components/lexique";
+@import "./4-components/contact";
+@import "./4-components/article";
+@import "./4-components/banner";
+@import "./4-components/slat";
+@import "./4-components/breadcrumb";
+@import "./4-components/logo-clients";
+@import "./4-components/skills";
+@import "./4-components/toggle-color";
+
+// Layouts
+@import "./5-layouts/header";
+@import "./5-layouts/footer";
+@import "./5-layouts/navigation";
+@import "./5-layouts/container";
+@import "./5-layouts/form";
+
+// Pages
+@import "./6-pages/home";
+@import "./6-pages/work";
+@import "./6-pages/cv";
+@import "./6-pages/articles";
+@import "./6-pages/apec";
+@import "./6-pages/badoit";
+@import "./6-pages/lois-ux";
+@import "./6-pages/404";
+
+@import "./7-themes/light-mode";

@@ -1,0 +1,701 @@
+body {
+    color: $text-color;
+}
+
+a {
+    text-decoration: none;
+    color: $color-white;
+
+    &.underline {
+        text-decoration: underline;
+        color: $color-highlight;
+    }
+
+    &.link-slide {
+        box-shadow: inset 0 0 0 0 #54b3d6;
+        color: $color-highlight;
+        margin: 0 -.25rem;
+        padding: 0 .25rem;
+        transition: color .3s ease-in-out, box-shadow .3s ease-in-out;
+
+        &:hover {
+            box-shadow: inset 200px 0 0 0 $color-highlight;
+            color: $color-black;
+        }
+    }
+}
+
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3,
+h4,
+.h4,
+h5,
+.h5 {
+    font-family: $title-font-family;
+    font-weight: 600;
+    line-height: 130%;
+}
+
+h1,
+.h1 {
+    font-size: 3rem;
+    margin-top: 0;
+    margin: 0 0 1rem 0;
+}
+
+h2,
+.h3 {
+    font-size: 2.4rem;
+    margin: 0 0 2rem 0;
+}
+
+h3,
+.h3 {
+    font-size: 1.8rem;
+    margin: 0 0 1rem 0;
+}
+
+h4,
+.h4 {
+    font-size: 1.4rem;
+    margin: 0 0 1rem 0;
+}
+
+h5,
+.h5 {
+    font-size: 1.2rem;
+    margin: 0 0 1rem 0;
+}
+
+.h1-presentation {
+    font-size: 2.6rem;
+    line-height: 100%;
+    color: $text-color;
+    margin-bottom: 0;
+    padding-bottom: 2rem;
+
+    small {
+        text-transform: initial;
+        font-weight: 400;
+    }
+}
+
+.name {
+    margin-bottom: 0;
+    line-height: 90%;
+}
+
+.post-title {
+    font-size: 2rem;
+}
+
+.text-highlight {
+    color: $color-highlight;
+}
+
+.headline {
+    display: block;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.txt-lrg {
+    font-size: 1.5rem;
+    line-height: 150%;
+    margin-bottom: 1.8rem;
+}
+
+.sub-heading {
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+}
+
+small {
+    font-size: 75%;
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 150%;
+    letter-spacing: -0.022rem;
+    margin: 0 0 1.8rem 0;
+
+    @media screen and (min-width: 1280px) {
+        font-size: 1.2rem;
+        margin: 0 0 1.8rem 0;
+    }
+}
+
+strong {
+    font-weight: 900;
+}
+
+em {
+    font-style: italic;
+}
+
+ul {
+    padding-left: 1rem;
+}
+
+li {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+
+figure {
+    img {
+        margin-bottom: 0.5rem;
+    }
+
+    figcaption {
+        font-size: 0.8rem;
+        font-style: italic;
+    }
+}
+
+.copyright {
+    font-size: 0.75rem;
+}
+
+.center {
+    text-align: center;
+}
+
+.text-shadow {
+    @include text-shadow;
+}
+
+.citation {
+    display: flex;
+
+    &:before {
+        font-family: 'american_typewriterregular', Arial, Helvetica, sans-serif;
+        content: "“";
+        font-size: 4em;
+        margin-right: 0.25em;
+    }
+
+    blockquote {
+        //background: #111111;
+        font-style: italic;
+        //border-left: 0.3rem solid #ccc;
+        margin: 0;
+
+        //padding: 2rem;
+        .blockquote__p {
+            margin-bottom: 0;
+            text-align: left;
+        }
+    }
+
+    @media screen and (min-width: 768px) {
+        blockquote {
+            align-self: center;
+        }
+    }
+}
+
+.caption {
+    background-color: #f7f7f7;
+    margin: 2rem 0;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 0.5rem;
+
+    figcaption {
+        font-size: 0.8rem;
+        color: #444;
+        line-height: 1.2rem;
+        padding-top: 0.9375rem;
+        text-align: left;
+        margin-bottom: 1em;
+        margin-top: 0.5em;
+    }
+}
+
+.highlight {
+    background-color: #35AE73;
+    padding: 5px 8px;
+    display: inline-block;
+}
+
+.small {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+/*****************************************************************************************/
+/*********** SF Pro Display **************************************************************/
+/*****************************************************************************************/
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Ultralight.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Ultralight.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Ultralight.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-UltralightItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-UltralightItalic.eot.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-UltralightItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-UltralightItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Ultralight.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Thin.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Thin.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Thin.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Thin.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-ThinItalic.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-ThinItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Thin.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-ThinItalic.ttf') format('truetype');
+    font-weight: 200;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Light.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-ThinItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-LightItalic.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-LightItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Regular.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Regular.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-RegularItalic.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-RegularItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-RegularItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-RegularItalic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Medium.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Medium.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-MediumItalic.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-MediumItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Semibold.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Semibold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Semibold.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Semibold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-SemiboldItalic.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-SemiboldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-SemiboldItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-SemiboldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Bold.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Bold.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-BoldItalic.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-BoldItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-BoldItalic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Black.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Black.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Black.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Black.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-BlackItalic.eot.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-BlackItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-BlackItalic.ttf') format('truetype');
+    font-weight: 800;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Heavy.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-Heavy.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Heavy.woff') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Heavy.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-HeavyItalic.eot');
+    src: url('../fonts/SF-Pro-Display/SF-Pro-Display-HeavyItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-HeavyItalic.ttf') format('woff'),
+        url('../fonts/SF-Pro-Display/SF-Pro-Display-Heavy.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+
+
+
+
+/*****************************************************************************************/
+/*********** SF Pro Text *****************************************************************/
+/*****************************************************************************************/
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-light.eot');
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-light.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-light.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-light') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-LightItalic.eot');
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-LightItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-regular.eot');
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-regular.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-RegularItalic.eot');
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-RegularItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-RegularItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-RegularItalic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-medium.eot');
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-medium.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-MediumItalic.eot');
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-MediumItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-MediumItalic') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-semibold.eot');
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-semibold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-semibold.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-semibold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-SemiboldItalic.eot');
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-SemiboldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-SemiboldItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-SemiboldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-bold.eot');
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-bold.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-BoldItalic.eot');
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-BoldItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-BoldItalic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-heavy.eot');
+    src: url('../fonts/SF-Pro-Text/sf-pro-text-heavy.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-heavy.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/sf-pro-text-heavy.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Text';
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-HeavyItalic.eot');
+    src: url('../fonts/SF-Pro-Text/SF-Pro-Text-HeavyItalic.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-HeavyItalic.woff') format('woff'),
+        url('../fonts/SF-Pro-Text/SF-Pro-Text-HeavyItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+
+
+
+
+/*****************************************************************************************/
+/*********** IBM Plex Sans ***************************************************************/
+/*****************************************************************************************/
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('../fonts/ibmplexsans-thin-webfont.eot');
+    src: url('../fonts/ibmplexsans-thin-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/ibmplexsans-thin-webfont.woff2') format('woff2'),
+        url('../fonts/ibmplexsans-thin-webfont.woff') format('woff'),
+        url('../fonts/ibmplexsans-thin-webfont.ttf') format('truetype'),
+        url('../fonts/ibmplexsans-thin-webfont.svg#ibm_plex_sansthin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('../fonts/ibmplexsans-light-webfont.eot');
+    src: url('../fonts/ibmplexsans-light-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/ibmplexsans-light-webfont.woff2') format('woff2'),
+        url('../fonts/ibmplexsans-light-webfont.woff') format('woff'),
+        url('../fonts/ibmplexsans-light-webfont.ttf') format('truetype'),
+        url('../fonts/ibmplexsans-light-webfont.svg#ibm_plex_sanslight') format('svg');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('../fonts/ibmplexsans-regular-webfont.eot');
+    src: url('../fonts/ibmplexsans-regular-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/ibmplexsans-regular-webfont.woff2') format('woff2'),
+        url('../fonts/ibmplexsans-regular-webfont.woff') format('woff'),
+        url('../fonts/ibmplexsans-regular-webfont.ttf') format('truetype'),
+        url('../fonts/ibmplexsans-regular-webfont.svg#ibm_plex_sansregular') format('svg');
+    font-weight: 400;
+    font-style: normal
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('../fonts/ibmplexsans-italic-webfont.eot');
+    src: url('../fonts/ibmplexsans-italic-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/ibmplexsans-italic-webfont.woff2') format('woff2'),
+        url('../fonts/ibmplexsans-italic-webfont.woff') format('woff'),
+        url('../fonts/ibmplexsans-italic-webfont.ttf') format('truetype'),
+        url('../fonts/ibmplexsans-italic-webfont.svg#ibm_plex_sansitalic') format('svg');
+    font-weight: 400;
+    font-style: italic;
+
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('../fonts/ibmplexsans-bold-webfont.eot');
+    src: url('../fonts/ibmplexsans-bold-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/ibmplexsans-bold-webfont.woff2') format('woff2'),
+        url('../fonts/ibmplexsans-bold-webfont.woff') format('woff'),
+        url('../fonts/ibmplexsans-bold-webfont.ttf') format('truetype'),
+        url('../fonts/ibmplexsans-bold-webfont.svg#ibm_plex_sansbold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('../fonts/ibmplexsans-bolditalic-webfont.eot');
+    src: url('../fonts/ibmplexsans-bolditalic-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/ibmplexsans-bolditalic-webfont.woff2') format('woff2'),
+        url('../fonts/ibmplexsans-bolditalic-webfont.woff') format('woff'),
+        url('../fonts/ibmplexsans-bolditalic-webfont.ttf') format('truetype'),
+        url('../fonts/ibmplexsans-bolditalic-webfont.svg#ibm_plex_sansbold_italic') format('svg');
+    font-weight: 700;
+    font-style: italic;
+
+}
+
+
+
+
+
+/*****************************************************************************************/
+/*********** IBM Plex Mono ***************************************************************/
+/*****************************************************************************************/
+
+@font-face {
+    font-family: 'IBM Plex Mono';
+    src: url('../fonts/ibmplexmono-regular-webfont.eot');
+    src: url('../fonts/ibmplexmono-regular-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/ibmplexmono-regular-webfont.woff2') format('woff2'),
+        url('../fonts/ibmplexmono-regular-webfont.woff') format('woff'),
+        url('../fonts/ibmplexmono-regular-webfont.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lato';
+    src: url('../fonts/lato-regular-webfont.eot');
+    src: url('../fonts/lato-regular-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/lato-regular-webfont.woff2') format('woff2'),
+        url('../fonts/lato-regular-webfont.woff') format('woff'),
+        url('../fonts/lato-regular-webfont.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+
+
+/*****************************************************************************************/
+/*********** Lato ************************************************************************/
+/*****************************************************************************************/
+
+@font-face {
+    font-family: 'Lato';
+    src: url('../fonts/lato-light-webfont.eot');
+    src: url('../fonts/lato-light-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/lato-light-webfont.woff2') format('woff2'),
+        url('../fonts/lato-light-webfont.woff') format('woff'),
+        url('../fonts/lato-light-webfont.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+
+
+
+
+/*****************************************************************************************/
+/*********** American Typewriter *********************************************************/
+/*****************************************************************************************/
+
+@font-face {
+    font-family: 'american_typewriterregular';
+    src: url('../fonts/american_typewriter_regular-webfont.eot');
+    src: url('../fonts/american_typewriter_regular-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/american_typewriter_regular-webfont.woff2') format('woff2'),
+        url('../fonts/american_typewriter_regular-webfont.woff') format('woff'),
+        url('../fonts/american_typewriter_regular-webfont.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}

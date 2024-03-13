@@ -1,0 +1,189 @@
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background-color: transparent;
+    background-clip: border-box;
+    overflow: hidden;
+    border-radius: $card-inner-border-radius;
+    max-width: 540px;
+    margin-bottom: 2rem;
+
+    @media (min-width: 768px) {
+        margin-right: 2rem;
+    }
+
+    .card-body {
+        padding: 2rem 1rem;
+    }
+
+    .card-title {
+        color: $text-color;
+        font-size: 1.8rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .card-text {
+        color: $text-color;
+        font-size: 1rem;
+        line-height: 1.2rem;
+    }
+
+    figure {
+        margin: 0;
+    }
+
+    img {
+        margin-bottom: 0;
+        border-top-left-radius: $card-inner-border-radius;
+        border-top-right-radius: $card-inner-border-radius;
+    }
+
+    &-icon {
+        display: flex;
+        justify-content: center;
+        padding: 2rem 0;
+
+        svg {
+            width: 150px;
+            height: auto;
+        }
+    }
+
+    &-head {
+        border-top-left-radius: $card-inner-border-radius;
+        border-top-right-radius: $card-inner-border-radius;
+    }
+
+    &-body {
+        background-color: $color-fourth;
+        border-bottom-left-radius: $card-inner-border-radius;
+        border-bottom-right-radius: $card-inner-border-radius;
+    }
+
+    &-icon {
+        svg {
+            width: 150px;
+            height: auto;
+        }
+    }
+
+    &-title {
+        color: $color-highlight;
+        margin-bottom: 1rem;
+    }
+
+    &-text {
+        font-size: 1rem;
+    }
+
+    .card-img,
+    .card-img-top {
+        border-top-left-radius: $card-inner-border-radius;
+        border-top-right-radius: $card-inner-border-radius;
+    }
+
+
+    /* Card projet */
+    &.card--projet {
+        max-width: 100%;
+        margin: 0;
+
+        .card-title {
+            text-align: center;
+        }
+
+        .card-text {
+            margin-bottom: 0;
+            text-align: center;
+
+            @media (min-width: 768px) {
+                min-height: 40px;
+            }
+        }
+
+        .card-head {
+            img {
+                width: 100%;
+            }
+        }
+    }
+
+
+
+    /* White card */
+    &.card--white {
+        .card-body {
+            background-color: #FFF;
+
+            .card-title,
+            .card-text {
+                color: $color-black;
+            }
+        }
+
+        &.card--apec .card-body {
+            background-color: #212838;
+        }
+
+        &.card--badoit .card-body {
+            background-color: #01391c;
+        }
+    }
+
+    /* Card Badoit */
+    &.card--badoit {
+        .card-body {
+            background-color: $color-badoit;
+            }
+    }
+
+    /* Card Apec */
+    &.card--apec {
+        .card-body {
+            background-color: $color-apec;
+            }
+    }
+
+    
+
+    /* Card Dolce Gusto */
+    &.card--dolce-gusto {
+        .card-body {
+            background-color: $color-dolce-gusto;
+            }
+    }
+
+
+
+    /* Card article */
+    &.card--article {
+        font-size: 1.4rem;
+
+        @media (min-width: 768px) {
+            max-width: 290px;
+        }
+
+        @media (min-width: 1024px) {
+            max-width: 260px;
+        }
+
+        @media (min-width: 1280px) {
+            max-width: 310px;
+        }
+
+        @media (min-width: 1440px) {
+            max-width: 360px;
+        }
+
+        @media (min-width: 1680px) {
+            max-width: 440px;
+        }
+
+        @media (min-width: 1920px) {
+            max-width: 360px;
+        }
+    }
+}

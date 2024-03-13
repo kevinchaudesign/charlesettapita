@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "firebase": "^10.8.1",
+    "sass": "^1.71.1"
+  },
+  "scripts": {
+    "sass": "sass --watch ./sass/main.scss:./public/assets/css/style.css --style compressed",
+    "prefix": "postcss ./public/assets/css/style.css --use autoprefixer -d ./public/assets/css/prefixed/"
+  }
+}

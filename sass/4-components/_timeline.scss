@@ -1,0 +1,210 @@
+.timeline {
+    max-width: 540px;
+    display: grid;
+    grid-template-columns: 55px 10px 10px 1fr;
+    grid-row-gap: 20px;
+    font-size: 0.75rem;
+    grid-template-areas:
+        "keydate__2022 line-freelance cell03 desc-freelance"
+        "keydate__2015 line-freelance line-tms desc-tms"
+        "keydate__2011 line-freelance line-highco desc-highco"
+        "keydate__2007 line-freelance line-4d desc-4d"
+        "keydate__2004 vide line-tcm desc-tcm"
+        "keydate__2000 vide line-tbwa desc-tbwa";
+
+    ul {
+        padding: 0;
+        margin: 0;
+    }
+
+    li {
+        list-style: none;
+        margin-bottom: 0.25rem;
+    }
+
+    &_job {
+        font-weight: bold;
+    }
+
+    .accounts {
+        font-size: 0.75rem;
+        font-weight: normal;
+        font-style: italic;
+
+        &::before {
+            content: " / ";
+        }
+    }
+
+    .line {
+        span {
+            display: block;
+            width: 6px;
+            height: 100%;
+            border-radius: 5px;
+        }
+    }
+
+    .keydate {
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: space-between;
+
+        span {
+            background-color: $color-third;
+            color: $color-white;
+            font-size: 0.75rem;
+            padding: 0.25rem 0.5rem;
+            border-radius: 25px;
+            width: fit-content;
+        }
+    }
+
+    .keydate__2022 {
+        grid-area: keydate__2022;
+        height: 320px;
+    }
+
+    .line-freelance {
+        grid-area: line-freelance;
+
+        span {
+            background-color: $color-freelance;
+        }
+    }
+
+    .desc-freelance {
+        grid-area: desc-freelance;
+    }
+
+    .keydate__2015 {
+        grid-area: keydate__2015;
+        height: 120px;
+    }
+
+    .line-tms {
+        grid-area: line-tms;
+
+        span {
+            background-color: #f08590;
+        }
+    }
+
+    .desc-tms {
+        grid-area: desc-tms;
+    }
+
+    .keydate__2011 {
+        grid-area: keydate__2011;
+        height: 80px;
+    }
+
+    .line-highco {
+        grid-area: line-highco;
+
+        span {
+            background-color: #D40300;
+        }
+    }
+
+    .desc-highco {
+        grid-area: desc-highco;
+    }
+
+    .keydate__2007 {
+        grid-area: keydate__2007;
+        height: 160px;
+    }
+
+    .line-4d {
+        grid-area: line-4d;
+
+        span {
+            background-color: #6d88c1;
+        }
+    }
+
+    .desc-4d {
+        grid-area: desc-4d;
+    }
+
+    .keydate__2003 {
+        grid-area: keydate__2004;
+        height: 160px;
+    }
+
+    .line-tcm {
+        grid-area: line-tcm;
+
+        span {
+            background-color: #6d88c1;
+        }
+    }
+
+    .desc-tcm {
+        grid-area: desc-tcm;
+    }
+
+    .keydate__2000 {
+        grid-area: keydate__2000;
+        height: 80px;
+    }
+
+    .line-tbwa {
+        grid-area: line-tbwa;
+
+        span {
+            background-color: #f8cc46;
+        }
+    }
+
+    .desc-tbwa {
+        grid-area: desc-tbwa;
+    }
+
+    .keydate__1998 {
+        grid-area: keydate__1998;
+        height: 80px;
+    }
+
+    .vide {
+        grid-area: vide;
+        background-color: red;
+    }
+
+    .period {
+        font-size: 1rem;
+        font-weight: 200;
+        text-transform: initial;
+    }
+
+    .company-name {
+        font-size: 1.2rem;
+        font-weight: 900;
+        text-transform: uppercase;
+    }
+
+    .company-freelance {
+        color: $color-freelance;
+    }
+
+    .company-tessi {
+        color: $color-tessi;
+    }
+
+    .company-highco {
+        color: $color-highco;
+    }
+
+    .company-4d {
+        color: $color-4d;
+    }
+
+    .company-tcm {
+        color: $color-tcm;
+    }
+
+    .company-tbwa {
+        color: $color-tbwa;
+    }
+}

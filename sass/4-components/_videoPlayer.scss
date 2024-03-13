@@ -1,0 +1,77 @@
+#video {
+    position: relative;
+    #info {
+      border: 1px solid black;
+      padding: 10px;
+      overflow: auto;
+      h1 {
+          margin: 0 ;
+          font-size: 1em;
+      }
+      p {
+          margin: 0 10px 0;
+          font-size: .8em;
+      }
+    }
+
+    /*Video Controls styling*/
+    #videoControls {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        background-image: linear-gradient(rgba(0,0,0,.9) 90%,rgba(0,0,0,.8) 90%,rgba(0,0,0,.7) 90%,rgba(0,0,0,.6) 90%,transparent 98%);
+        /*progress bars styles*/
+        #progress {
+            height: 5px;
+            width: 100%;
+            position: relative;
+            background-color: rgba(102,102,102,1);
+            > div {
+                position: absolute;
+            }
+            #loadProgress {
+                height: 5px;
+                background-color: rgba(153,153,153,1);;
+            }
+            #playProgress {
+                height: 5px;
+                background: yellow;
+            }
+        }
+
+        #videoButtons {
+          padding: 10px 20px;
+            #videoButtonsGroups {
+                display: flex;  
+                justify-content: space-between;
+                .playerButton {
+                  background: rgba(0,0,0,0);
+                  height: 100%;
+                  width: 30px;
+                  color: #FFF;
+                  border:none;
+                  cursor: pointer;
+                      &:hover {
+                        color: #FFF;
+                      }
+                }
+                #videoButtonsSound {
+                    display: flex;
+                    /*Time info styling*/
+                    #timeInfo {
+                      color: #CCC;
+                      font-size: .6em;
+                      padding: 6px 10px;
+                      display: none;
+                      @media screen and (min-width: 992px){
+                          display: block;
+                      }
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+  

@@ -1,0 +1,180 @@
+footer {
+    display: grid;
+    font-size: 0.85rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+
+    .logo_kevin-chau figure {
+        width: 60px;
+        height: 60px;
+        margin: 0;
+    }
+
+    ul {
+        padding-left: 0;
+    }
+
+    li {
+        list-style: none;
+        margin-bottom: 1rem;
+    }
+
+    .svg-inline--fa {
+        margin-right: 0.75rem;
+    }
+
+    .footer__content {
+        grid-column-start: 2;
+    }
+
+    .footer__links {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 15px;
+        margin-bottom: 1rem;
+
+        @media(min-width: 768px) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer__links i {
+            margin-right: 10px;
+        }
+
+        .footer__links__group {
+            display: flex;
+            flex-flow: column wrap;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    .footer__legal {
+        .footer__legal__copyright {
+            margin-bottom: 0.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #424245;
+        }
+
+        .footer__legal__links {
+            ul {
+                @media(min-width: 768px) {
+                    display: flex;
+                    flex-flow: row wrap;
+                    padding-left: 0;
+                }
+            }
+
+            li:not(:first-child) {
+                @media(min-width: 768px) {
+                    padding-left: 1rem;
+                }
+            }
+
+            li:not(:last-child) {
+                @media(min-width: 768px) {
+                    padding-right: 1rem;
+                    border-right: 1px solid #424245;
+                }
+            }
+        }
+    }
+
+    .footer__businesscard {
+        display: flex;
+        flex-flow: column wrap;
+        padding-top: 2rem;
+        border-top: 1px solid #424245;
+
+        @media (min-width: 768px) {
+            flex-flow: row wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer__businesscard__identity {
+            display: flex;
+            flex-flow: row wrap;
+            align-items: center;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+
+            //border-bottom: 1px solid #424245;
+            @media (min-width: 768px) {
+                margin-bottom: 0;
+                padding-bottom: 0;
+            }
+
+            img {
+                border-radius: 5px;
+                margin-bottom: 0;
+            }
+        }
+    }
+
+    .identity {
+        display: flex;
+        flex-flow: column wrap;
+        justify-content: center;
+        font-size: 0.95rem;
+        margin-left: 1rem;
+
+        .identity__name {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: .1rem;
+        }
+
+        &__function {
+            color: $color-highlight;
+        }
+    }
+
+    .socials {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: space-between;
+        margin-bottom: 0;
+
+        li {
+            font-size: 1.1rem;
+            margin-bottom: 0;
+
+            a {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 36px;
+                height: 36px;
+                border-radius: 50%;
+                border: 1px solid #FFF;
+
+                svg {
+                    margin-right: 0;
+                    fill: $color-white;
+                }
+            }
+
+
+            @media (min-width: 768px) {
+                &:not(:last-child) {
+                    margin-right: 1.5rem;
+                }
+
+                &:last-child {
+                    display: none;
+                }
+            }
+        }
+    }
+}
