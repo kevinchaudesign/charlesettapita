@@ -15,6 +15,16 @@ img {
     }
 }
 
+/*****************************/
+/********** Mariage **********/
+/*****************************/
+.divider {
+    margin: 2rem 0;
+}
+
+/*****************************/
+
+
 .section {
     display: grid;
     background-color: #000;
@@ -31,8 +41,12 @@ img {
         }
     }
 
-    &--profil {
-        padding-top: 0;
+    &:last-child {
+        padding-bottom: 10rem;
+    }
+
+    &--first {
+        padding-top: 2rem;
     }
 
     .section--light {
@@ -58,10 +72,6 @@ img {
 
 .shadow {
     text-shadow: 0 10px 16px 0 rgb(0 0 0 / 20%), 0 6px 20px 0 rgb(0 0 0 / 19%) !important;
-}
-
-.center {
-    text-align: center;
 }
 
 .ribbon {
