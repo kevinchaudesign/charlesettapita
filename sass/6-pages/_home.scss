@@ -1,20 +1,28 @@
 .home {
     .section--cover {
-        background: url(../img/cover-drawing@2x.webp) no-repeat center center;
+        background: url(../img/cover-mairie.webp) no-repeat center center;
         background-size: cover;
         padding-bottom: 0;
+        height: 520px;
 
         @media screen and (min-width: 768px) {
-            background: url(../img/cover-drawing.webp) no-repeat center center;
-            background-size: cover;
+            height: 820px;
+        }
+
+        @media screen and (min-width: 1024px) {
+            height: 600px;
+        }
+
+        @media screen and (min-width: 1680px) {
+            height: 750px;
+        }
+
+        @media screen and (min-width: 1920px) {
+            height: 800px;
         }
 
         .presentation {
-            margin-top: 4rem;
-
-            .h1-presentation {
-                color: $color-highlight
-            }
+            margin-top: 0;
 
             @media screen and (min-width: 768px) {
                 margin-top: 4rem;

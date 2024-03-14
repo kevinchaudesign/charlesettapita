@@ -123,39 +123,7 @@
                 color: $color-black;
             }
         }
-
-        &.card--apec .card-body {
-            background-color: #212838;
-        }
-
-        &.card--badoit .card-body {
-            background-color: #01391c;
-        }
     }
-
-    /* Card Badoit */
-    &.card--badoit {
-        .card-body {
-            background-color: $color-badoit;
-            }
-    }
-
-    /* Card Apec */
-    &.card--apec {
-        .card-body {
-            background-color: $color-apec;
-            }
-    }
-
-    
-
-    /* Card Dolce Gusto */
-    &.card--dolce-gusto {
-        .card-body {
-            background-color: $color-dolce-gusto;
-            }
-    }
-
 
 
     /* Card article */
