@@ -21,6 +21,10 @@ body {
     height: 33px;
 }
 
+.text-color-primary {
+    color: $color-primary;
+}
+
 .text-color-secondary {
     color: $color-secondary;
 }
@@ -127,7 +131,6 @@ p {
     font-size: 1rem;
     font-weight: 300;
     line-height: 150%;
-    letter-spacing: 0.1rem;
     margin: 0 0 1.8rem 0;
 }
 
