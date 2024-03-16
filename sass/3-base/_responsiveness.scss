@@ -31,7 +31,7 @@ footer {
         @media screen and (min-width: 768px) {
             grid-template-columns: 2rem 1fr 2rem;
         }
-    
+
         @media screen and (min-width: 1024px) {
             grid-template-columns: 3rem 1fr 3rem;
         }
@@ -47,6 +47,7 @@ footer {
         @media screen and (min-width: 1680px) {
             grid-template-columns: 6rem 1fr 6rem;
         }
+
         @media screen and (min-width: 1920px) {
             grid-template-columns: 8rem 1fr 8rem;
         }

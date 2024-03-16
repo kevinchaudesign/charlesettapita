@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "charles-tapita"
-  }
+    "default": "charles-tapita",
+    "firebase logout": "charles-tapita"
+  },
+  "targets": {},
+  "etags": {}
 }
