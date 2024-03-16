@@ -22,15 +22,16 @@ let timer = setInterval(function() {
   let seconds = Math.floor((diff % (1000 * 60)) / 1000);
 
   // display
-  document.getElementById("timer").innerHTML =
+
+  /*document.getElementById("timer").innerHTML =
     "<div class=\"days\"> \
-  <div class=\"numbers\">" + days + "</div>days</div> \
+  <div class=\"numbers\">" + days + "</div>jours</div> \
 <div class=\"hours\"> \
-  <div class=\"numbers\">" + hours + "</div>hours</div> \
+  <div class=\"numbers\">" + hours + "</div>heures</div> \
 <div class=\"minutes\"> \
   <div class=\"numbers\">" + minutes + "</div>minutes</div> \
 <div class=\"seconds\"> \
-  <div class=\"numbers\">" + seconds + "</div>seconds</div> \
+  <div class=\"numbers\">" + seconds + "</div>secondes</div> \
 </div>";
 
-}, 1000);
+}, 1000); */
