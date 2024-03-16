@@ -1,0 +1,43 @@
+.countdown {
+    margin-top: 0.75rem;
+
+    #timer {
+        text-align: center;
+        text-transform: uppercase;
+        display: flex;
+        justify-content: center;
+      }
+      
+      .days, .hours, .minutes, .seconds {
+        padding: 5px;
+        border-radius: 5px;
+        font-size: 0.65rem;
+        //border: 1px solid;
+      }
+      
+      .days {
+        //background: $violet;
+      }
+      
+      .hours {
+        //background: $red;
+      }
+      
+      .minutes {
+        //background: $yellow;
+      }
+      
+      .seconds {
+        //background: $green;
+      }
+      
+      .numbers {
+        font-size: 1.2rem;
+      }
+}
+
+
+
+
+
+
