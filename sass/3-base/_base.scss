@@ -42,6 +42,15 @@ img {
     grid-template-columns: 25px 1fr;
 }
 
+.puce {
+    background-color: $color-secondary;
+    color: $color-white;
+    padding: 0.25rem 0.65rem;
+    border-radius: 100%;
+    text-align: center;
+    margin-right: 0.5rem;
+}
+
 /*****************************/
 
 
