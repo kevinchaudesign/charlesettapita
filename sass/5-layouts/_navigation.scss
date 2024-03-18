@@ -42,7 +42,7 @@
   top: 0;
   left: 0;
   z-index: 1;
-  background: url(../img/navigation.webp) no-repeat;
+  background-color: $color-secondary;
   background-size: cover;
   transition: transform 0.5s cubic-bezier(.16, .68, .43, .99);
   transform: translate3d(200%, 0, 0);
@@ -107,6 +107,13 @@
 
 // End .navigation
 
+
+/***** ROSE VIOLETTE ******************/
+.menu-button {
+  padding: 1rem;
+  background-color: $color-secondary;
+  border-radius: 50%;
+}
 
 
 /*****************************************/
