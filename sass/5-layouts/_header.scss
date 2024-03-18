@@ -70,11 +70,14 @@ header {
 	width: 25px;
 	height: 20px;
 	position: fixed;
-	top: 23px;
+	bottom: 23px;
 	right: 25px;
 	display: block;
 	cursor: pointer;
 	z-index: 3;
+	@media screen and (min-width: 768px) {
+		top: 23px;
+	}
 
 	.before,
 	.middle,

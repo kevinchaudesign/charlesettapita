@@ -42,7 +42,7 @@
   top: 0;
   left: 0;
   z-index: 1;
-  background-color: $color-secondary;
+  background: #8f87a6;
   background-size: cover;
   transition: transform 0.5s cubic-bezier(.16, .68, .43, .99);
   transform: translate3d(200%, 0, 0);
@@ -66,8 +66,13 @@
     align-items: center;
 
     li {
-      margin: 0 0 4rem 0;
-      font-size: 2rem;
+      margin: 0 0 2.5rem 0;
+      font-size: 1.5rem;
+      letter-spacing: 0.25rem;
+      @media (min-width: 1280px) {
+          font-size: 2rem;
+          margin: 0 0 4rem 0;
+      }
 
       a {
         color: #FFF;
