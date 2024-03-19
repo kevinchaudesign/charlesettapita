@@ -1,9 +1,9 @@
 .home {
     .section--cover {
-        background: url(../img/cover-mairie.webp) no-repeat center center;
+        background: url(../img/cover-mairie.png) no-repeat center center;
         background-size: cover;
         padding-bottom: 0;
-        height: 520px;
+        height: calc(100vh - 105px);
 
         @media screen and (min-width: 768px) {
             height: 820px;
