@@ -54,8 +54,14 @@ body {
     font-size: 1.8rem
 }
 
-.text-space {
-    margin: 3rem 0
+
+.subtitle-list {
+    font-size: 1.2rem;
+    font-family: "$primary-font-family";
+    margin: 0 0 0.5rem 0;
+    font-weight: 400;
+    letter-spacing: 0.1rem;
+    color: $color-secondary;
 }
 
 /*****************************/
@@ -103,6 +109,10 @@ h1,
     font-size: 3rem;
     margin-top: 0;
     margin: 0 0 1rem 0;
+    @media screen and (min-width: 768px) {
+        font-size: 4rem;
+    }
+    
 }
 
 h2,
@@ -139,9 +149,9 @@ small {
 }
 
 p {
-    font-size: 1rem;
+    font-size: 1.2rem;
     font-weight: 300;
-    line-height: 150%;
+    line-height: 130%;
     margin: 0 0 1.8rem 0;
 }
 
@@ -154,7 +164,7 @@ em {
 }
 
 ul {
-    padding-left: 1rem;
+    padding: 0;
 }
 
 li {
@@ -273,6 +283,55 @@ figure {
     font-style: normal;
 
 }
+
+@font-face {
+    font-family: 'Abhaya Libre';
+    src: url('../fonts/abhayalibre-medium-webfont.eot');
+    src: url('../fonts/abhayalibre-medium-webfont?#iefix') format('embedded-opentype'),
+         url('../fonts/abhayalibre-medium-webfont.woff2') format('woff2'),
+         url('../fonts/abhayalibre-medium-webfont.woff') format('woff'),
+         url('../fonts/abhayalibre-medium-webfont.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'Abhaya Libre';
+    src: url('../fonts/abhayalibre-semibold-webfont.eot');
+    src: url('../fonts/abhayalibre-semibold-webfont?#iefix') format('embedded-opentype'),
+         url('../fonts/abhayalibre-semibold-webfont.woff2') format('woff2'),
+         url('../fonts/abhayalibre-semibold-webfont.woff') format('woff'),
+         url('../fonts/abhayalibre-semibold-webfont.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+
+} 
+
+@font-face {
+    font-family: 'Abhaya Libre';
+    src: url('../fonts/abhayalibre-bold-webfont.eot');
+    src: url('../fonts/abhayalibre-bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('../fonts/abhayalibre-bold-webfont.woff2') format('woff2'),
+         url('../fonts/abhayalibre-bold-webfont.woff') format('woff'),
+         url('../fonts/abhayalibre-bold-webfont.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'Abhaya Libre';
+    src: url('../fonts/abhayalibre-extrabold-webfont.eot');
+    src: url('../fonts/abhayalibre-extrabold-webfont?#iefix') format('embedded-opentype'),
+         url('../fonts/abhayalibre-extrabold-webfont.woff2') format('woff2'),
+         url('../fonts/abhayalibre-extrabold-webfont.woff') format('woff'),
+         url('../fonts/abhayalibre-extrabold-webfont.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+
+}
+
 
 
 /*****************************************************************************************/
