@@ -19,13 +19,13 @@
   <nav class="navigation" role="navigation">
     <ul class="navigation__menu">
       <li><a href="index.html" title="Accueil">Accueil</a></li>
-      <li><a href="index.html" title="Réponse">Réponse</a></li>
-      <li><a href="index.html" title="Planning">Planning</a></li>
-      <li><a href="index.html" title="Adresses">Adresses</a></li>
+      <li><a href="index.html#reponse" title="Réponse" onclick="location.reload()">Réponse</a></li>
+      <li><a href="index.html#planning" title="Planning" onclick="location.reload()">Planning</a></li>
+      <li><a href="index.html#adresses" title="Adresses" onclick="location.reload()">Adresses</a></li>
       <li><a href="notre-histoire.html" title="Notre histoire">Notre histoire</a></li>
-      <li><a href="index.html" title="Cagnotte">Cagnotte</a></li>
+      <li><a href="index.html#cagnotte" title="Cagnotte" onclick="location.reload()">Cagnotte</a></li>
       <li><a href="hebergements.html" title="Hébergements">Hébergements</a></li>
-      <li><a href="#contact" title="Contact">Contact</a></li>
+      <li><a href="#contact" title="Contact" onclick="location.reload()">Contact</a></li>
     </ul>  
   </nav>
 
@@ -47,6 +47,14 @@
             <span>Tapita</span>
           </h1>
           <span class="headline text-color-secondary">se disent oui</span>
+          <div class="date-banner">
+            <img style="margin: 0;" src="assets/img/date-banner@2x.png" width="168" height="52">
+          </div>
+
+          <!--
+          <div class="countdown">
+            <div id="timer"></div>
+          </div>-->
   
         </div>
       </section>
@@ -82,31 +90,35 @@
           <h2>Adresses</h2>
             <div class="adresses">
               <div>
-                <strong class="text-color-secondary">
-                  <img
-                    class="icon"
-                    src="assets/img/pin.svg"
-                    alt="Planning"
-                    width="16"
-                    height="26"/>
-                  Mairie d'Asnières-sur-Seine
-                </strong><br>
-                <span>1, place de l'hôtel de ville</span><br>
-                <span>92100 Asnières-sur-Seine</span><br>
+                <p style="margin-bottom: 0;">
+                  <strong class="text-color-secondary">
+                    <img
+                      class="icon"
+                      src="assets/img/pin.svg"
+                      alt="Planning"
+                      width="16"
+                      height="26"/>
+                    Mairie d'Asnières-sur-Seine
+                  </strong><br>
+                  1, place de l'hôtel de ville<br>
+                  92100 Asnières-sur-Seine
+                </p>
                 <a class="button" href="https://maps.app.goo.gl/TGSEdRGrSHSdmoVX8" href="_self">Je lance le GPS</a>
               </div>
   
               <div>
-                <strong class="text-color-secondary">
-                  <img
-                    class="icon"
-                    src="assets/img/pin.svg"
-                    alt="Planning"
-                    width="16"
-                    height="26"/>
-                  Domaine des Clos Vallées</strong><br>
-                <span>7, rue de la Croisette</span><br>
-                <span>78980 Longnes</span><br>
+                <p style="margin-bottom: 0;">
+                  <strong class="text-color-secondary">
+                    <img
+                      class="icon"
+                      src="assets/img/pin.svg"
+                      alt="Planning"
+                      width="16"
+                      height="26"/>
+                    Domaine des Clos Vallées</strong><br>
+                    7, rue de la Croisette<br>
+                    78980 Longnes
+                </p>
                 <a class="button" href="https://maps.app.goo.gl/9ioianXzNa76V94N6" href="_self">Je lance le GPS</a>
               </div>
             </div>
@@ -131,15 +143,15 @@
         <div class="section__content">
           <img class="divider" src="assets/img/divider@4x.png" width="315" height="36">
           <h2>Cagnotte</h2>
-          <p>Vous pouvez nous aider à réaliser notre projet de voyage de noces.</p>
+          <p>Plutôt qu’une liste de mariage, nous avons créé une cagnotte indépendante et sécurisée pour nous aider à financer notre voyage de noces.  Votre présence reste notre plus beau cadeau ! </p>
           <img class="image-responsive" src="assets/img/honeymoon@2x.png" width="317" height="305" alt="Notre lune de miel">
           <div class="adresses">
             <div>
-              <strong class="text-color-secondary"> <span class="puce">1</span> Urne</strong><br><br>
-              Une urne sera à disposition pour recueillir à votre bon coeur votre généreuse contribution</div>
+              <h3 class="subtitle-list"><span class="puce">1</span> Urne</h3>
+              <p>Une urne sera à disposition pour recueillir à votre bon coeur votre contribution</p></div>
             <div>
-              <strong class="text-color-secondary"><span class="puce">2</span> Cagnotte en ligne</strong><br><br>
-              Vous pouvez aussi participer via la cagnotte en ligne<br>
+              <h3 class="subtitle-list"><span class="puce">2</span> Cagnotte en ligne</h3>
+              <p style="margin-bottom: 0">Pour les plus connectés, vous pouvez participer via la cagnotte en ligne</p>
               <a class="button" href="https://app.lyf.eu/pot/fr/8cbc17aa-8502-4975-bbe1-e4a7cfcd26e9?lang=en" href="_self">Je participe à la cagnotte</a>
             </div>
           </div>
@@ -151,7 +163,7 @@
         <div class="section__content">
           <img class="divider" src="assets/img/divider@4x.png" width="315" height="36">
           <h2>Hébergements</h2>
-            <p>Appartements, maison, chambre ou logements entiers.<br>
+            <p style="margin-bottom: 0">Appartements, maisons, chambres ou logements entiers.<br>
               Vous trouverez ici une sélection d'hébergements à proximité du lieu des festivités.
             </p>
             <a class="button" href="hebergements.html">Voir les logements</a>
@@ -159,7 +171,7 @@
       </section>
   
       <!-- Contactez-nous -->
-      <section class="section center" style="padding-bottom: 10rem">
+      <section class="section center" style="padding-bottom: 10rem" id="contact">
         <div class="section__content"> 
           <img class="divider" src="assets/img/divider@4x.png" width="315" height="36">
   
@@ -178,6 +190,7 @@
   </div>
 
   <script src="assets/js/app.js"></script>
+  <!--<script src="assets/js/countdown.js"></script>-->
 
 </body>
 </html>

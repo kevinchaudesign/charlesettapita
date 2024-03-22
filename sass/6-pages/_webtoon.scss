@@ -1,0 +1,28 @@
+.webtoon {
+    .margin-sides {
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+    .text-webtoon {
+        font-size: 1.5rem;
+        text-transform: uppercase;
+        margin-bottom: 3rem;
+    }
+}
+
+
+.webtoon-grid {
+    display: grid;
+    grid-template-columns: 1rem 1fr 1rem;
+
+    @media screen and (min-width: 768px) {
+        grid-template-columns: 2rem 1fr 2rem;
+    }
+
+    @media screen and (min-width: 1024px) {
+        grid-template-columns: 1fr 800px 1fr;
+    }
+    p {
+        grid-column-start: 2;
+    }
+}
