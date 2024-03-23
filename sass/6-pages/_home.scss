@@ -20,23 +20,6 @@
         @media screen and (min-width: 1920px) {
             height: 860px;
         }
-
-        .presentation {
-            margin-top: 0;
-
-            @media screen and (min-width: 768px) {
-                margin-top: 4rem;
-            }
-
-            &__desc {
-                margin: 0 auto;
-                width: 300px;
-
-                @media screen and (min-width: 768px) {
-                    width: 680px;
-                }
-            }
-        }
     }
 }
 

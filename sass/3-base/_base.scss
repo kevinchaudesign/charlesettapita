@@ -56,6 +56,19 @@ img {
     margin: 15px 0 0 0;
 }
 
+.wallpaper {
+    background: url(../img/wallpaper-kungfu-titti.webp) no-repeat center center;
+    background-size: cover;
+    padding-bottom: 0;
+    height: calc(100vh - 105px);
+
+    @media screen and (min-width: 1024px) {
+        height: 100vh;
+    }
+}
+    
+
+
 /*****************************/
 
 
