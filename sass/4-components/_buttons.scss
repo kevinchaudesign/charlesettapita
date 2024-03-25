@@ -99,4 +99,12 @@ $colors: (
   margin: 1.5rem auto;
   padding: 1em 2em;
   display: inline-block;
+
+  &.button--kungfu {
+    color: #fdcc01;
+    background-color: #890e04;
+    bottom: none;
+    border: 1px solid #890e04;
+  }
 }
+

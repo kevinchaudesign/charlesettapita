@@ -56,17 +56,6 @@ img {
     margin: 15px 0 0 0;
 }
 
-.section--kungfu-titti {
-    padding: 0;
-    background: url(../img/wallpaper-kungfu-titti.webp) no-repeat center center;
-    background-size: cover;
-    padding-bottom: 0;
-    height: calc(100vh - 105px);
-
-    @media screen and (min-width: 1024px) {
-        height: 100v;
-    }
-}
     
 
 
@@ -114,6 +103,17 @@ img {
 
     .section__content {
         grid-column-start: 2;
+    }
+
+    &.section--kungfu-titti {
+        padding: 0 0 3rem 0;
+        background: url(../img/wallpaper-kungfu-titti.webp) no-repeat center center;
+        background-size: cover;
+        height: calc(100vh - 105px);
+    
+        @media screen and (min-width: 1024px) {
+            height: 100vh;
+        }
     }
 
 }
