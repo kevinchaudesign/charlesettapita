@@ -1,0 +1,59 @@
+.photos {
+
+    .section--album {
+        .prez {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+
+        h1 {
+            color: $color-white;
+            font-size: 3.5rem;
+            margin: 0;
+        }
+    }
+
+    .section--preparatifs {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../photos/preview/preparatifs/M-188.jpg) no-repeat center center;
+        background-size: cover;
+        height: 40vh;
+
+        @media screen and (min-width: 1680px) {
+            height: 100vh;
+        }
+    }
+
+    .section--mairie {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../photos/preview/mairie/M-797.jpg) no-repeat center center;
+        background-size: cover;
+        height: 40vh;
+
+        @media screen and (min-width: 1680px) {
+            height: 100vh;
+        }
+    }
+
+    .section--ceremonie {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../photos/preview/ceremonie/M-934.jpg) no-repeat center center;
+        background-size: cover;
+        height: 60vh;
+
+        @media screen and (min-width: 1680px) {
+            height: 100vh;
+        }
+    }
+
+    .section--soiree {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../photos/preview/soiree/M-1435.jpg) no-repeat center center;
+        background-size: cover;
+        height: 65vh;
+
+        @media screen and (min-width: 1680px) {
+            height: 180vh;
+        }
+
+    }
+}
