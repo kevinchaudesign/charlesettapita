@@ -115,6 +115,26 @@ img {
             height: 100vh;
         }
     }
+    &.section--404 {
+        padding: 0 0 3rem 0;
+        background: url(../img/404.webp) no-repeat center center;
+        background-size: cover;
+        height: calc(100vh - 105px);
+    
+        @media screen and (min-width: 1024px) {
+            height: 100vh;
+        }
+    }
+    &.section--410 {
+        padding: 0 0 3rem 0;
+        background: url(../img/410.webp) no-repeat center center;
+        background-size: cover;
+        height: calc(100vh - 105px);
+    
+        @media screen and (min-width: 1024px) {
+            height: 100vh;
+        }
+    }
 
 }
 
