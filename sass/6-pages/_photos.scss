@@ -11,47 +11,56 @@
 
         h1 {
             color: $color-white;
-            font-size: 3.5rem;
+            font-size: 3rem;
             margin: 0;
+            @media screen and (min-width: 1280px) {
+                font-size: 4rem;
+            }
+            @media screen and (min-width: 1680px) {
+                font-size: 6rem;
+            }
+            @media screen and (min-width: 1920px) {
+                font-size: 7rem;
+            }
         }
     }
 
     .section--preparatifs {
-        background: linear-gradient(rgba(143, 135, 166, 0.5), rgba(0, 0, 0, 0.5)), url(../photos/cover/M-188.jpg) no-repeat center center;
+        background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(../photos/cover/M-188.jpg) no-repeat center center;
         background-size: cover;
-        height: 40vh;
+        height: 50vh;
 
-        @media screen and (min-width: 1680px) {
+        @media screen and (min-width: 1280px) {
             height: 100vh;
         }
     }
 
     .section--mairie {
-        background: linear-gradient(rgba(143, 135, 166, 0.5), rgba(0, 0, 0, 0.5)), url(../photos/cover/M-797.jpg) no-repeat center center;
+        background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(../photos/cover/M-797.jpg) no-repeat center center;
         background-size: cover;
         height: 40vh;
 
-        @media screen and (min-width: 1680px) {
+        @media screen and (min-width: 1280px) {
             height: 100vh;
         }
     }
 
     .section--ceremonie {
-        background: linear-gradient(rgba(143, 135, 166, 0.5), rgba(0, 0, 0, 0.5)), url(../photos/cover/M-934.jpg) no-repeat center center;
+        background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(../photos/cover/M-934.jpg) no-repeat center center;
         background-size: cover;
         height: 60vh;
 
-        @media screen and (min-width: 1680px) {
+        @media screen and (min-width: 1280px) {
             height: 100vh;
         }
     }
 
     .section--soiree {
-        background: linear-gradient(rgba(143, 135, 166, 0.5), rgba(0, 0, 0, 0.5)), url(../photos/cover/M-1435.jpg) no-repeat center center;
+        background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url(../photos/cover/M-1435.jpg) no-repeat center center;
         background-size: cover;
         height: 65vh;
 
-        @media screen and (min-width: 1680px) {
+        @media screen and (min-width: 1280px) {
             height: 180vh;
         }
 
