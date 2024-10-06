@@ -9,7 +9,43 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "headers": [
+      {
+        "source": "/videos.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          },
+          {
+            "key": "x-firebase-status",
+            "value": "410"
+          }
+        ]
+      },
+      {
+        "source": "/wallpaper.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          },
+          {
+            "key": "x-firebase-status",
+            "value": "410"
+          }
+        ]
+      }
+    ],
     "rewrites": [
+      {
+        "source": "/videos.html",
+        "destination": "/410.html"
+      },
+      {
+        "source": "/wallpaper.html",
+        "destination": "/410.html"
+      },
       {
         "source": "**",
         "destination": "/404.html"
