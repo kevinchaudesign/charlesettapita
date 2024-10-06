@@ -10,6 +10,12 @@ jobs:
     steps:
       - uses: actions/checkout@v2
       
+      - name: Install Dependencies
+        run: npm ci  # ou yarn install si vous utilisez Yarn
+      
+      - name: Build
+        run: npm run build  # ou la commande pour construire votre projet
+      
       - name: Deploy to Firebase
         uses: w9jds/firebase-action@master
         with:
