@@ -11,7 +11,7 @@
     ],
     "headers": [
       {
-        "source": "/videos.html",
+        "source": "/censored-story.html",
         "headers": [
           {
             "key": "Cache-Control",
@@ -39,16 +39,16 @@
     ],
     "rewrites": [
       {
-        "source": "/videos.html",
+        "source": "**",
+        "destination": "/404.html"
+      },
+      {
+        "source": "/censored-story.html",
         "destination": "/410.html"
       },
       {
         "source": "/wallpaper.html",
         "destination": "/410.html"
-      },
-      {
-        "source": "**",
-        "destination": "/404.html"
       }
     ],
     "cleanUrls" : true
