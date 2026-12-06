@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "firebase": "^10.8.1",
+    "firebase": "^12.14.0",
     "sass": "^1.71.1"
   },
   "scripts": {
